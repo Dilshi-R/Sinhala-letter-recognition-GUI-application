@@ -1,2 +1,1 @@
-# Sinhala-letter-recognition-GUI-application
-A GUI-based application for recognizing handwritten Sinhala letters ('අ',1:'එ',2:'ඉ',3:'උ'using machine learning and image processing.
+A GUI-based Sinhala handwritten character recognition application that uses a drawing canvas and the K-Nearest Neighbors (KNN) algorithm to identify Sinhala letters (අ, එ, ඉ, උ).
